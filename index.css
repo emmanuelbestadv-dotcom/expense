@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@keyframes blink-badge {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes flash-green {
+  0%, 100% { background-color: transparent; }
+  10%, 90% { background-color: rgba(16, 185, 129, 0.15); }
+  50% { background-color: rgba(16, 185, 129, 0.3); }
+}
+
+@keyframes flash-red {
+  0%, 100% { background-color: transparent; }
+  10%, 90% { background-color: rgba(239, 68, 68, 0.15); }
+  50% { background-color: rgba(239, 68, 68, 0.3); }
+}
+
+.blink-badge-recent {
+  animation: blink-badge 1s ease-in-out 5;
+}
+
+.flash-row-green {
+  animation: flash-green 5s ease-in-out;
+}
+
+.flash-row-red {
+  animation: flash-red 5s ease-in-out;
+}
